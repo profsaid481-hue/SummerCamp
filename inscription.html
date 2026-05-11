@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Summer Camp 2026 | Smart Kids Marrakech</title>
+    <meta name="description" content="Inscrivez votre enfant au Smart Kids Summer Camp 2026 à Marrakech. Formulaire d'inscription rapide et sécurisé.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo_eset_kids_ref2_elegant_1.png">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-info">
+                <a href="tel:+212524000000"><i class="fas fa-phone"></i> +212 5XX-XXXXXX</a>
+            </div>
+            <div class="top-social">
+                <a href="https://wa.me/212600000000" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="mailto:contact@smartkids.ma"><i class="fas fa-envelope"></i> contact@smartkids.ma</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo_eset_kids_ref2_elegant_1.png" alt="ESET Kids Summer Camp">
+                <div class="logo-text">
+                    ESET Kids
+                    <span>Summer Camp 2026</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="packs.html">Packs</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="inscription.html" class="active">Inscription</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="inscription.html" class="nav-cta"><i class="fas fa-user-plus"></i> Inscrire mon enfant</a></li>
+            </ul>
+
+            <button class="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- FORMULAIRE D'INSCRIPTION -->
+    <section class="section form-section" style="padding-top:40px;padding-bottom:60px;">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <h1><i class="fas fa-user-plus"></i> Inscription Summer Camp 2026</h1>
+                    <p>Remplissez le formulaire ci-dessous pour pré-inscrire votre enfant. Notre équipe vous contactera rapidement.</p>
+                </div>
+
+                <div class="form-body">
+                    <form id="inscription-form">
+                        <div class="form-grid">
+
+                            <!-- Nom du parent -->
+                            <div class="form-group">
+                                <label for="nom-parent">Nom et prénom du parent <span class="required">*</span></label>
+                                <input type="text" id="nom-parent" name="nom_parent" required placeholder="Ex: Fatima Alaoui">
+                            </div>
+
+                            <!-- Téléphone -->
+                            <div class="form-group">
+                                <label for="telephone">Téléphone <span class="required">*</span></label>
+                                <input type="tel" id="telephone" name="telephone" required placeholder="Ex: +212 6XX-XXXXXX">
+                            </div>
+
+                            <!-- WhatsApp -->
+                            <div class="form-group">
+                                <label for="whatsapp">WhatsApp</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ex: +212 6XX-XXXXXX">
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required placeholder="Ex: parent@email.com">
+                            </div>
+
+                            <!-- Nom de l'enfant -->
+                            <div class="form-group">
+                                <label for="nom-enfant">Nom et prénom de l'enfant <span class="required">*</span></label>
+                                <input type="text" id="nom-enfant" name="nom_enfant" required placeholder="Ex: Youssef Alaoui">
+                            </div>
+
+                            <!-- Âge -->
+                            <div class="form-group">
+                                <label for="age-enfant">Âge de l'enfant <span class="required">*</span></label>
+                                <input type="number" id="age-enfant" name="age_enfant" min="5" max="16" required placeholder="Ex: 8">
+                            </div>
+
+                            <!-- Pack choisi -->
+                            <div class="form-group">
+                                <label for="pack-choisi">Pack choisi <span class="required">*</span></label>
+                                <select id="pack-choisi" name="pack_choisi" required>
+                                    <option value="">-- Sélectionnez un pack --</option>
+                                    <option value="vip">Pack VIP - 2150 DH</option>
+                                    <option value="genius">Pack Genius - 1850 DH</option>
+                                    <option value="discovery">Pack Discovery - 1710 DH</option>
+                                    <option value="myskills">Pack My Skills - 1490 DH</option>
+                                </select>
+                            </div>
+
+                            <!-- Période -->
+                            <div class="form-group">
+                                <label for="periode">Période souhaitée <span class="required">*</span></label>
+                                <select id="periode" name="periode" required>
+                                    <option value="">-- Sélectionnez une période --</option>
+                                    <option value="periode1">Période 1 : du 30/06 au 12/07</option>
+                                    <option value="periode2">Période 2 : du 14/07 au 26/07</option>
+                                    <option value="les-deux">Les deux périodes</option>
+                                </select>
+                            </div>
+
+                            <!-- Allergies -->
+                            <div class="form-group full-width">
+                                <label for="allergies">Allergies ou informations importantes</label>
+                                <textarea id="allergies" name="allergies" rows="3" placeholder="Indiquez ici toute allergie alimentaire, médicale ou information importante concernant votre enfant..."></textarea>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group full-width">
+                                <label for="message">Message complémentaire</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Avez-vous des questions ou des demandes particulières ?"></textarea>
+                            </div>
+
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Envoyer l'inscription
+                            </button>
+                        </div>
+
+                        <div class="form-reassurance">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Notre équipe vous contactera rapidement pour confirmer l'inscription et vous donner toutes les informations nécessaires.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo_eset_kids_ref2_elegant_1.png" alt="ESET Kids">
+                    <p>Smart Kids Summer Camp 2026 à Marrakech. Un programme éducatif, amusant et sécurisé pour vos enfants.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/212600000000"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="packs.html">Packs</a></li>
+                        <li><a href="tarifs.html">Tarifs</a></li>
+                        <li><a href="inscription.html">Inscription</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Activités</h4>
+                    <ul>
+                        <li><a href="#">Sports</a></li>
+                        <li><a href="#">Arts & Créativité</a></li>
+                        <li><a href="#">Sciences</a></li>
+                        <li><a href="#">Langues</a></li>
+                        <li><a href="#">Sorties</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+212524000000">+212 5XX-XXXXXX</a></li>
+                        <li><a href="mailto:contact@smartkids.ma">contact@smartkids.ma</a></li>
+                        <li><a href="https://wa.me/212600000000">WhatsApp</a></li>
+                        <li><a href="contact.html">Marrakech, Maroc</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ESET Kids Summer Camp Marrakech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/212600000000" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
